@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "app.py": {
+      "excludeFiles": "{tests/**,notebooks/**,training/**,**/*.ipynb,venv/**,.venv/**,__pycache__/**}"
+    }
+  }
+}

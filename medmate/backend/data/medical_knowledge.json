@@ -1,0 +1,50 @@
+[
+  {
+    "id": "kb-01",
+    "category": "Emergency Triage",
+    "title": "Red Flag Emergency Symptoms",
+    "content": "Seek immediate emergency medical care (call 911 or local emergency services) for chest pain or pressure, difficulty breathing, sudden weakness or numbness on one side, slurred speech, severe uncontrolled bleeding, loss of consciousness, or severe allergic reactions with swelling of the face or throat."
+  },
+  {
+    "id": "kb-02",
+    "category": "Fever & Infection",
+    "title": "Fever Management in Adults",
+    "content": "A normal body temperature is around 98.6 F (37 C). Mild fevers under 102 F (38.9 C) can be managed with rest, adequate fluid intake (water, oral rehydration solution, clear broths), and light clothing. Over-the-counter acetaminophen or ibuprofen may help reduce discomfort if not contraindicated. Seek medical evaluation if fever exceeds 103 F (39.4 C), lasts more than 3 days, or is accompanied by stiff neck, confusion, or rash."
+  },
+  {
+    "id": "kb-03",
+    "category": "Respiratory",
+    "title": "Common Cold, Cough & Sore Throat",
+    "content": "Most upper respiratory infections are viral and resolve within 7 to 10 days. Supportive care includes warm salt-water gargles, honey (for adults and children over 1 year), steam inhalation, humidifier use, and staying hydrated. Antibiotics do not treat viral infections. Consult a clinician if symptoms worsen after 5 days, if you have high fever, wheezing, or shortness of breath."
+  },
+  {
+    "id": "kb-04",
+    "category": "Digestive Health",
+    "title": "Nausea, Vomiting & Diarrhea Hydration",
+    "content": "Primary treatment for acute gastroenteritis is preventing dehydration using small, frequent sips of oral rehydration solution (ORS) or electrolyte fluids. Avoid heavy, greasy, or spicy foods initially and reintroduce bland foods (bananas, rice, applesauce, toast) as tolerated. Seek medical care for signs of dehydration (dizziness, dark urine, dry mouth), blood in stool, or persistent vomiting for over 24 hours."
+  },
+  {
+    "id": "kb-05",
+    "category": "Cardiovascular & Wellness",
+    "title": "Blood Pressure & Heart Health",
+    "content": "Healthy lifestyle habits for blood pressure include reducing sodium intake (under 2,300 mg/day), regular aerobic exercise (at least 150 minutes/week of moderate activity), maintaining a balanced diet rich in fruits, vegetables, and whole grains, limiting alcohol, avoiding tobacco, and managing stress. Monitor blood pressure consistently if diagnosed with hypertension and never stop prescribed medications without consulting your doctor."
+  },
+  {
+    "id": "kb-06",
+    "category": "Dermatology",
+    "title": "Minor Cuts, Burns & Skin Rashes",
+    "content": "For minor cuts, wash with clean running water and mild soap, apply gentle pressure to stop bleeding, and cover with a sterile bandage. For minor first-degree burns, cool under cool (not ice-cold) running water for 10 to 20 minutes. Do not pop blisters. Seek medical attention for deep wounds, burns covering large areas, spreading redness, warmth, pus, or unexplained rashes with fever."
+  },
+  {
+    "id": "kb-07",
+    "category": "Mental Health",
+    "title": "Stress, Sleep Hygiene & Anxiety",
+    "content": "Good sleep hygiene includes keeping a consistent sleep/wake schedule, aiming for 7 to 9 hours of sleep, avoiding caffeine and screens 1 hour before bed, and keeping the bedroom cool and dark. For stress and anxiety, structured breathing exercises (such as 4-7-8 breathing), mindfulness, and regular physical activity can help. Reach out to a mental health professional or crisis helpline if distress interferes with daily functioning."
+  },
+  {
+    "id": "kb-08",
+    "category": "Nutrition & Hydration",
+    "title": "Daily Hydration & Balanced Nutrition",
+    "content": "General fluid needs vary by climate and activity, typically around 2 to 3 liters of fluids per day from water and food. A balanced plate includes half vegetables and fruits, one-quarter lean protein, and one-quarter whole grains. Adequate vitamin D, iron, and fiber support immune and metabolic health."
+  }
+]
